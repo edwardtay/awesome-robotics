@@ -386,6 +386,7 @@ VR teleoperation is the primary way to collect robot demonstration data.
 | [awesome-scrapers](https://github.com/edwardtay/awesome-scrapers) | Scrapers, crawlers, and data extraction tools. |
 | [awesome-web3-ai](https://github.com/edwardtay/awesome-web3-ai) | Web3 x AI tools, agent frameworks, and protocols. |
 | [awesome-OSINT](https://github.com/edwardtay/awesome-OSINT) | OSINT tools: people search, domains, social media, geolocation, breach data. |
+| [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) | Curated robotics and embodied AI resources covering simulation, datasets, benchmarks, and hardware. |
 
 ## Contributing
 
