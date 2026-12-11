@@ -176,6 +176,7 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 
 ## 🦿 Humanoid & Legged Robots
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
 | [Pinocchio](https://github.com/stack-of-tasks/pinocchio) | 4k | C++/Python | Fast rigid-body dynamics and kinematics for humanoids. |
