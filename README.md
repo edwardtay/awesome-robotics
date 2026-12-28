@@ -44,8 +44,8 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 | [ROS 2](https://github.com/ros2/ros2) | 7k | Robot middleware, real-time, DDS, multi-platform. |
 | [Navigation2](https://github.com/ros-navigation/navigation2) | 5k | Path planning, obstacle avoidance, behavior trees. |
 | [MoveIt 2](https://github.com/moveit/moveit2) | 2k | Motion planning for robotic arms. |
-| [Foxglove SDK](https://github.com/foxglove/foxglove-sdk) | 330 | SDK for publishing multimodal robotics data to Foxglove visualizations. |
-| [micro-ROS](https://github.com/micro-ROS/micro_ros_setup) | 535 | ROS 2 on microcontrollers (ESP32, STM32). |
+| [Foxglove SDK](https://github.com/foxglove/foxglove-sdk) | 332 | SDK for publishing multimodal robotics data to Foxglove visualizations. |
+| [micro-ROS](https://github.com/micro-ROS/micro_ros_setup) | 537 | ROS 2 on microcontrollers (ESP32, STM32). |
 | [ros2_control](https://github.com/ros-controls/ros2_control) | 1k | Hardware abstraction and real-time control. |
 | [ROS Bridge](https://github.com/RobotWebTools/rosbridge_suite) | 1k | WebSocket bridge, connect web/mobile apps to robots. |
 
@@ -55,7 +55,7 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [Genesis](https://github.com/Genesis-Embodied-AI/genesis-world) | 30k | Python | Simulation platform for general-purpose robotics and embodied-AI learning. |
+| [Genesis](https://github.com/Genesis-Embodied-AI/genesis-world) | 31k | Python | Simulation platform for general-purpose robotics and embodied-AI learning. |
 | [PyBullet](https://github.com/bulletphysics/bullet3) | 15k | C++/Python | Real-time physics engine, widely used in RL. |
 | [MuJoCo](https://github.com/google-deepmind/mujoco) | 19k | C | Physics engine widely used for robotics and reinforcement learning. |
 | [Isaac Lab](https://github.com/isaac-sim/IsaacLab) | 9k | Python | NVIDIA's framework for robot learning at GPU scale. |
@@ -63,8 +63,8 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 | [Drake](https://github.com/RobotLocomotion/drake) | 4k | C++/Python | MIT, planning, control, and verification toolkit. |
 | [Gazebo](https://github.com/gazebosim/gz-sim) | 2k | C++ | Standard ROS simulator with accurate physics and sensors. |
 | [NVIDIA Isaac Sim](https://github.com/isaac-sim/IsaacSim) | 5k | Python | GPU-accelerated sim with photorealistic rendering. |
-| [SAPIEN](https://github.com/haosulab/SAPIEN) | 887 | Python | Manipulation sim for articulated objects. |
-| [CoppeliaSim](https://github.com/CoppeliaRobotics/CoppeliaSimLib) | 157 | C++ | Versatile robot simulator (formerly V-REP). |
+| [SAPIEN](https://github.com/haosulab/SAPIEN) | 889 | Python | Manipulation sim for articulated objects. |
+| [CoppeliaSim](https://github.com/CoppeliaRobotics/CoppeliaSimLib) | 158 | C++ | Versatile robot simulator (formerly V-REP). |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -77,8 +77,8 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 | [OMPL](https://github.com/ompl/ompl) | 2k | C++ | Sampling-based planners (RRT, PRM, etc.). |
 | [CuRobo](https://github.com/NVlabs/curobo) | 2k | Python | NVIDIA CUDA-accelerated motion generation and planning. |
 | [MoveIt Pro SDK](https://github.com/PickNikRobotics/moveit_studio_sdk) | 10 | C++ | Public SDK mirror for building MoveIt Pro behaviors and integrations. |
-| [Ruckig](https://github.com/pantor/ruckig) | 1k | C++ | Real-time jerk-limited, time-optimal trajectory generation (used by MoveIt 2). |
-| [Tesseract](https://github.com/tesseract-robotics/tesseract) | 411 | C++ | Motion-planning environment for industrial robotics. |
+| [Ruckig](https://github.com/pantor/ruckig) | 2k | C++ | Real-time jerk-limited, time-optimal trajectory generation (used by MoveIt 2). |
+| [Tesseract](https://github.com/tesseract-robotics/tesseract) | 413 | C++ | Motion-planning environment for industrial robotics. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -88,7 +88,7 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 |------|-------|----------|-------------|
 | [OpenCV](https://github.com/opencv/opencv) | 92k | C++/Python | Foundational computer vision library. |
 | [Segment Anything](https://github.com/facebookresearch/segment-anything) | 55k | Python | Meta's zero-shot segmentation, segment any object. ⚠️ |
-| [YOLOv8/11](https://github.com/ultralytics/ultralytics) | 64k | Python | Real-time detection, segmentation, and pose estimation. |
+| [YOLOv8/11](https://github.com/ultralytics/ultralytics) | 65k | Python | Real-time detection, segmentation, and pose estimation. |
 | [Open3D](https://github.com/isl-org/Open3D) | 14k | C++/Python | 3D point cloud processing, RGBD, visualization. |
 | [PCL](https://github.com/PointCloudLibrary/pcl) | 11k | C++ | Point clouds, filtering, segmentation, registration. |
 | [Grounded SAM](https://github.com/IDEA-Research/Grounded-SAM-2) | 4k | Python | Open-set detection + segmentation for robot perception. |
@@ -102,11 +102,11 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [openpilot](https://github.com/commaai/openpilot) | 66k | Python | comma.ai driver assist for 300+ car models. |
+| [openpilot](https://github.com/commaai/openpilot) | 67k | Python | comma.ai driver assist for 300+ car models. |
 | [Apollo](https://github.com/ApolloAuto/apollo) | 27k | C++ | Baidu's autonomous driving platform. |
 | [CARLA](https://github.com/carla-simulator/carla) | 15k | C++ | Autonomous driving simulator. |
 | [Autoware](https://github.com/autowarefoundation/autoware) | 12k | C++ | Full-stack autonomous driving on ROS 2. |
-| [Lanelet2](https://github.com/fzi-forschungszentrum-informatik/Lanelet2) | 987 | C++ | HD map framework for autonomous driving. |
+| [Lanelet2](https://github.com/fzi-forschungszentrum-informatik/Lanelet2) | 988 | C++ | HD map framework for autonomous driving. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -156,8 +156,8 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 |------|-------|----------|-------------|
 | [GraspNet](https://github.com/graspnet/graspnet-baseline) | 1k | Python | 6-DoF grasp detection on point clouds. ⚠️ |
 | [AnyGrasp](https://github.com/graspnet/anygrasp_sdk) | 1k | Python | Grasp detection for any object in dense clutter. |
-| [Contact-GraspNet](https://github.com/NVlabs/contact_graspnet) | 560 | Python | NVIDIA 6-DoF grasps conditioned on contact regions. ⚠️ |
-| [Dex-Net](https://github.com/BerkeleyAutomation/dex-net) | 363 | Python | Deep learning grasp quality for bin-picking. ⚠️ |
+| [Contact-GraspNet](https://github.com/NVlabs/contact_graspnet) | 563 | Python | NVIDIA 6-DoF grasps conditioned on contact regions. ⚠️ |
+| [Dex-Net](https://github.com/BerkeleyAutomation/dex-net) | 361 | Python | Deep learning grasp quality for bin-picking. ⚠️ |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -167,10 +167,10 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 |------|-------|----------|-------------|
 | [ArduPilot](https://github.com/ArduPilot/ardupilot) | 17k | C++ | Autopilot software for planes, copters, rovers, and submarines. |
 | [PX4](https://github.com/PX4/PX4-Autopilot) | 13k | C++ | Flight controller for drones and VTOL. |
-| [MAVLink](https://github.com/mavlink/mavlink) | 2k | C | Lightweight drone-to-ground messaging protocol. |
+| [MAVLink](https://github.com/mavlink/mavlink) | 3k | C | Lightweight drone-to-ground messaging protocol. |
 | [QGroundControl](https://github.com/mavlink/qgroundcontrol) | 5k | C++ | Cross-platform ground control station. |
 | [MAVROS](https://github.com/mavlink/mavros) | 1k | C++ | MAVLink driver for ROS, connect to PX4/ArduPilot. |
-| [Aerostack2](https://github.com/aerostack2/aerostack2) | 425 | C++ | ROS 2 framework for autonomous aerial robots. |
+| [Aerostack2](https://github.com/aerostack2/aerostack2) | 428 | C++ | ROS 2 framework for autonomous aerial robots. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -194,8 +194,8 @@ ROS 2 is the production-ready successor to ROS 1: real-time support, DDS communi
 |------|-------|----------|-------------|
 | [Casadi](https://github.com/casadi/casadi) | 2k | C++/Python | Nonlinear optimization and algorithmic differentiation for MPC. |
 | [control-toolbox](https://github.com/ethz-adrl/control-toolbox) | 2k | C++ | ETH Zurich, optimal control and estimation. ⚠️ |
-| [RBDL](https://github.com/rbdl/rbdl) | 715 | C++ | Rigid Body Dynamics, forward/inverse dynamics. ⚠️ |
-| [Orocos KDL](https://github.com/orocos/orocos_kinematics_dynamics) | 919 | C++ | Kinematics and dynamics library for ROS. |
+| [RBDL](https://github.com/rbdl/rbdl) | 716 | C++ | Rigid Body Dynamics, forward/inverse dynamics. ⚠️ |
+| [Orocos KDL](https://github.com/orocos/orocos_kinematics_dynamics) | 920 | C++ | Kinematics and dynamics library for ROS. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -207,7 +207,7 @@ Using LLMs and VLMs to make robots understand language, plan, and reason.
 |------|-------|----------|-------------|
 | [LeRobot](https://github.com/huggingface/lerobot) | 30k | Python | Hugging Face's platform for real-world robot learning with shared datasets. |
 | [Octo](https://github.com/octo-models/octo) | 2k | Python | Generalist robot policy trained on Open X-Embodiment. ⚠️ |
-| [VoxPoser](https://github.com/huangwl18/VoxPoser) | 841 | Python | Composable 3D value maps from LLMs for manipulation. ⚠️ |
+| [VoxPoser](https://github.com/huangwl18/VoxPoser) | 844 | Python | Composable 3D value maps from LLMs for manipulation. ⚠️ |
 | [RoboGen](https://github.com/Genesis-Embodied-AI/RoboGen) | 1k | Python | LLM-driven automated robot skill generation. ⚠️ |
 | [OpenVLA](https://github.com/openvla/openvla) | 7k | Python | 7B open vision-language-action model for generalist manipulation. ⚠️ |
 | [openpi (π0)](https://github.com/Physical-Intelligence/openpi) | 15k | Python | Physical Intelligence's open π0 / π0.5 VLA weights and code. |
@@ -224,7 +224,7 @@ Using LLMs and VLMs to make robots understand language, plan, and reason.
 | [gRPC](https://github.com/grpc/grpc) | 46k | Multi | RPC framework for robot-cloud communication. |
 | [ZeroMQ](https://github.com/zeromq/libzmq) | 11k | C | Async messaging library for robot systems. |
 | [Eclipse Zenoh](https://github.com/eclipse-zenoh/zenoh) | 3k | Rust | Pub/sub protocol emerging as ROS 2 middleware alternative. |
-| [ROS 2 DDS](https://github.com/ros2/rmw_fastrtps) | 210 | C++ | ROS 2 middleware using Fast-RTPS. |
+| [ROS 2 DDS](https://github.com/ros2/rmw_fastrtps) | 211 | C++ | ROS 2 middleware using Fast-RTPS. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -236,7 +236,7 @@ Using LLMs and VLMs to make robots understand language, plan, and reason.
 | [USD (Universal Scene)](https://github.com/PixarAnimationStudios/OpenUSD) | 8k | C++ | Pixar's scene description, used by NVIDIA Isaac Sim. |
 | [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) | 5k | XML | Curated robot models (UR5, Franka, Unitree, etc.). |
 | [xacro](https://github.com/ros/xacro) | 128 | Python | XML macro language for URDF. |
-| [robot_state_publisher](https://github.com/ros/robot_state_publisher) | 127 | C++ | Publishes robot transforms from URDF. |
+| [robot_state_publisher](https://github.com/ros/robot_state_publisher) | 128 | C++ | Publishes robot transforms from URDF. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -244,9 +244,9 @@ Using LLMs and VLMs to make robots understand language, plan, and reason.
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [CARLA ScenarioRunner](https://github.com/carla-simulator/scenario_runner) | 694 | Python | Autonomous driving test scenarios. |
-| [ROS 2 Launch Testing](https://github.com/ros2/launch) | 156 | Python | Integration testing for ROS 2 systems. |
-| [rosbag2](https://github.com/ros2/rosbag2) | 454 | C++ | Record and replay ROS 2 topic data. |
+| [CARLA ScenarioRunner](https://github.com/carla-simulator/scenario_runner) | 695 | Python | Autonomous driving test scenarios. |
+| [ROS 2 Launch Testing](https://github.com/ros2/launch) | 157 | Python | Integration testing for ROS 2 systems. |
+| [rosbag2](https://github.com/ros2/rosbag2) | 455 | C++ | Record and replay ROS 2 topic data. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -276,7 +276,7 @@ Using LLMs and VLMs to make robots understand language, plan, and reason.
 | [IKFast](https://github.com/rdiankov/openrave) | 826 | C++ | Analytical inverse kinematics solver distributed with OpenRAVE. |
 | [ikpy](https://github.com/Phylliade/ikpy) | 1k | Python | Pure Python inverse kinematics, great for prototyping. |
 | [easy_handeye](https://github.com/IFL-CAMP/easy_handeye) | 1k | Python | Hand-eye calibration for robot arms. |
-| [KDL](https://github.com/orocos/orocos_kinematics_dynamics) | 919 | C++ | Orocos kinematics and dynamics for ROS. |
+| [KDL](https://github.com/orocos/orocos_kinematics_dynamics) | 920 | C++ | Orocos kinematics and dynamics for ROS. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -288,7 +288,7 @@ Using LLMs and VLMs to make robots understand language, plan, and reason.
 |------|-------|----------|-------------|
 | [Gradio](https://github.com/gradio-app/gradio) | 44k | Python | Quick web UIs for robot demos and teleoperation. |
 | [SayCan](https://github.com/google-research/google-research/tree/master/saycan) | - | Python | Google's LLM-based robot task grounding. |
-| [RViz2](https://github.com/ros2/rviz) | 506 | C++ | 3D visualization for ROS 2. |
+| [RViz2](https://github.com/ros2/rviz) | 509 | C++ | 3D visualization for ROS 2. |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
@@ -300,7 +300,7 @@ VR teleoperation is the primary way to collect robot demonstration data.
 |------|-------|----------|-------------|
 | [Open TeleVision](https://github.com/OpenTeleVision/TeleVision) | 1k | Python | Immersive VR teleoperation for bimanual dexterous control. ⚠️ |
 | [UMI](https://github.com/real-stanford/universal_manipulation_interface) | 2k | Python | Stanford's manipulation interface for scalable data collection. |
-| [GELLO](https://github.com/wuphilipp/gello_software) | 577 | Python | Low-cost teleoperation with 3D-printed replicas. |
+| [GELLO](https://github.com/wuphilipp/gello_software) | 576 | Python | Low-cost teleoperation with 3D-printed replicas. |
 | [Dexterous Teleop](https://github.com/dexsuite/dex-retargeting) | 1k | Python | Hand motion retargeting for dexterous robot teleop. ⚠️ |
 | [NVIDIA Omniverse](https://developer.nvidia.com/omniverse) | - | Python | Digital twin platform for robot sim and remote operation. |
 
@@ -310,8 +310,8 @@ VR teleoperation is the primary way to collect robot demonstration data.
 
 | Tool | Stars | Language | Description |
 |------|-------|----------|-------------|
-| [Open-RMF](https://github.com/open-rmf/rmf) | 475 | C++ | Robot Fleet Management for multi-robot coordination. |
-| [Crazyswarm2](https://github.com/IMRCLab/crazyswarm2) | 275 | Python | ROS 2 framework for Crazyflie nano-drone swarms. |
+| [Open-RMF](https://github.com/open-rmf/rmf) | 477 | C++ | Robot Fleet Management for multi-robot coordination. |
+| [Crazyswarm2](https://github.com/IMRCLab/crazyswarm2) | 277 | Python | ROS 2 framework for Crazyflie nano-drone swarms. |
 | [ARGoS](https://github.com/ilpincy/argos3) | 324 | C++ | Multi-robot simulator, 10,000+ robots. |
 | [MAPF](https://github.com/Jiaoyang-Li/CBSH2-RTC) | 139 | C++ | Multi-Agent Path Finding with conflict-based search. ⚠️ |
 | [Buzz](https://github.com/buzz-lang/Buzz) | 320 | C | Programming language for robot swarms. |
