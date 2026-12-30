@@ -263,6 +263,7 @@ Using LLMs and VLMs to make robots understand language, plan, and reason.
 | [Hello Robot Stretch](https://github.com/hello-robot/stretch_ros2) | Mobile Manipulator | Affordable mobile manipulator for home robotics. |
 | [myCobot 280](https://shop.elephantrobotics.com/collections/mycobot-280?ref=qijqadzm) | Arm | Desktop 6-axis arm from Elephant Robotics with Python, ROS, and Arduino support. |
 | [myAGV](https://shop.elephantrobotics.com/collections/myagv-smart-navigation-robot?ref=qijqadzm) | Mobile | Compact mobile base from Elephant Robotics with lidar SLAM and ROS navigation. |
+| [HUILAN Chassis ROS 2](https://github.com/huilanrobotics/huilan-chassis-ros2) | Mobile | MIT open-source ROS 2 Humble/Jazzy CAN 2.0B and RS-232 drivers and URDFs for 50–500 kg differential, 4WS, Ackermann, and tracked robot chassis ([docs](https://huilanrobotics.com/resources/ros2-sdk/)). |
 
 <p align="right">(<a href="#readme">⬆ back to top</a>)</p>
 
